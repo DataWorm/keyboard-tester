@@ -1,0 +1,26 @@
+# Electron Build Artifacts
+
+# Node modules (will be installed by Docker/npm)
+node_modules/
+
+# Build output (temporary, will be copied to releases/)
+dist/
+
+# Temporary files
+*.log
+npm-debug.log*
+.npm
+
+# macOS
+.DS_Store
+
+# index.html is copied from main directory before each build
+index.html
+
+# Keep these in Git:
+# - package.json
+# - package-lock.json (for reproducible builds)
+# - main.js
+# - build-*.sh
+# - Dockerfile*
+# - README*.md

@@ -1,0 +1,44 @@
+{
+  "name": "keyboard-tester",
+  "version": "1.0.0",
+  "description": "Test keyboard functionality by pressing all keys",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-builder",
+    "package:win": "electron-builder --win portable",
+    "package:mac": "electron-builder --mac",
+    "package:linux": "electron-builder --linux AppImage",
+    "build:all": "npm run package:win && npm run package:mac && npm run package:linux"
+  },
+  "keywords": ["keyboard", "tester", "hardware"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.keyboardtester.app",
+    "productName": "Keyboard Tester",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.utilities"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    }
+  }
+}

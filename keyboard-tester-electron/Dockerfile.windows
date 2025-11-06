@@ -1,0 +1,17 @@
+FROM electronuserland/builder:wine
+
+# This official electron-builder image includes Wine for Windows builds
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+
+# Install dependencies
+RUN npm install
+
+# Copy source files
+COPY . .
+
+# Build for Windows
+CMD ["npm", "run", "package:win"]

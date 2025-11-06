@@ -1,0 +1,32 @@
+# Tauri Build Artifacts
+
+# Node modules
+node_modules/
+
+# Rust build artifacts (large, will be rebuilt)
+src-tauri/target/
+
+# public/ directory (HTML copied from main before build)
+public/
+
+# Temporary files
+*.log
+npm-debug.log*
+.npm
+
+# macOS
+.DS_Store
+
+# Python cache (from icon creation script)
+__pycache__/
+*.pyc
+create-icons.py
+
+# Keep these in Git:
+# - package.json
+# - src-tauri/Cargo.toml
+# - src-tauri/tauri.conf.json
+# - src-tauri/src/
+# - build-*.sh
+# - Dockerfile*
+# - README*.md

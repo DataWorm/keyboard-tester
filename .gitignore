@@ -1,0 +1,26 @@
+# Keyboard Tester - Main .gitignore
+
+# Allow source files
+!keyboard-tester.html
+!README.md
+!BUILD-SUMMARY.md
+!DOCKER-BUILD-STATUS.md
+
+# Allow releases directory content
+!releases/
+!releases/**/*.exe
+!releases/**/*.AppImage
+!releases/**/*.dmg
+!releases/**/*.deb
+!releases/**/*.app
+
+# Ignore macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Ignore temporary files
+*.tmp
+*.log
+*~
+.*.swp
